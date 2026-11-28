@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragment.HomeFragment">
+
+    <TextView
+        android:id="@+id/tv_hour"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/concert_one"
+        android:includeFontPadding="false"
+        android:text="3"
+        android:textColor="#1E1A16"
+        android:textSize="92sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_minute"
+        style="@style/concert_one_38"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:includeFontPadding="false"
+        android:text="37"
+        android:textColor="#1E1A16"
+        app:layout_constraintBaseline_toBaselineOf="@id/tv_hour"
+        app:layout_constraintStart_toEndOf="@id/tv_hour" />
+
+    <com.nuvora.launcher.Utile.VerticalTextView
+        android:id="@+id/tv_date"
+        style="@style/concert_one_30"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:includeFontPadding="false"
+        android:text="3 NOVEMBER"
+        android:textColor="#1E1A16"
+        app:layout_constraintStart_toStartOf="@id/tv_hour"
+        app:layout_constraintTop_toBottomOf="@id/tv_hour" />
+
+    <com.nuvora.launcher.Utile.VerticalTextView
+        android:id="@+id/tv_location"
+        style="@style/dms_bold_11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:includeFontPadding="false"
+        android:text="Manchester, United Kingdom"
+        android:textColor="#1E1A16"
+        app:layout_constraintBottom_toBottomOf="@id/tv_date"
+        app:layout_constraintStart_toEndOf="@id/tv_date"
+        app:layout_constraintTop_toTopOf="@id/tv_date"
+        app:layout_constraintVertical_bias="0.25" />
+
+    <com.nuvora.launcher.Utile.VerticalTextView
+        android:id="@+id/tv_day"
+        style="@style/concert_one_30"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:includeFontPadding="false"
+        android:text="TUE"
+        android:textColor="#1E1A16"
+        app:layout_constraintStart_toEndOf="@id/tv_location"
+        app:layout_constraintTop_toTopOf="@id/tv_date" />
+
+    <TextView
+        android:id="@+id/tv_quote"
+        style="@style/dms_bold_12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:lineSpacingMultiplier="1.15"
+        android:text="&quot;The limit is not the sky.\nThe limit is the mind.&quot;"
+        android:textColor="#1E1A16"
+        app:layout_constraintStart_toStartOf="@id/tv_hour"
+        app:layout_constraintTop_toBottomOf="@id/tv_date" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

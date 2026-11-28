@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="concert_one_1">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">1sp</item>
+    </style>
+    <style name="concert_one_2">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">2sp</item>
+    </style>
+    <style name="concert_one_3">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">3sp</item>
+    </style>
+    <style name="concert_one_4">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">4sp</item>
+    </style>
+    <style name="concert_one_5">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">5sp</item>
+    </style>
+    <style name="concert_one_6">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">6sp</item>
+    </style>
+    <style name="concert_one_7">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">7sp</item>
+    </style>
+    <style name="concert_one_8">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">8sp</item>
+    </style>
+    <style name="concert_one_9">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">9sp</item>
+    </style>
+    <style name="concert_one_10">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+    <style name="concert_one_11">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="concert_one_12">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="concert_one_13">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="concert_one_14">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="concert_one_15">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="concert_one_16">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="concert_one_17">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="concert_one_18">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="concert_one_19">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">19sp</item>
+    </style>
+    <style name="concert_one_20">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="concert_one_21">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">21sp</item>
+    </style>
+    <style name="concert_one_22">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="concert_one_23">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">23sp</item>
+    </style>
+    <style name="concert_one_24">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="concert_one_25">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">25sp</item>
+    </style>
+    <style name="concert_one_26">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+    <style name="concert_one_27">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">27sp</item>
+    </style>
+    <style name="concert_one_28">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="concert_one_29">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">29sp</item>
+    </style>
+    <style name="concert_one_30">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">30sp</item>
+    </style>
+    <style name="concert_one_31">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">31sp</item>
+    </style>
+    <style name="concert_one_32">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+    <style name="concert_one_33">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">33sp</item>
+    </style>
+    <style name="concert_one_34">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">34sp</item>
+    </style>
+    <style name="concert_one_35">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">35sp</item>
+    </style>
+    <style name="concert_one_36">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">36sp</item>
+    </style>
+    <style name="concert_one_37">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">37sp</item>
+    </style>
+    <style name="concert_one_38">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">38sp</item>
+    </style>
+    <style name="concert_one_39">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">39sp</item>
+    </style>
+    <style name="concert_one_40">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">40sp</item>
+    </style>
+    <style name="concert_one_41">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">41sp</item>
+    </style>
+    <style name="concert_one_42">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">42sp</item>
+    </style>
+    <style name="concert_one_43">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">43sp</item>
+    </style>
+    <style name="concert_one_44">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">44sp</item>
+    </style>
+    <style name="concert_one_45">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">45sp</item>
+    </style>
+    <style name="concert_one_46">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">46sp</item>
+    </style>
+    <style name="concert_one_47">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">47sp</item>
+    </style>
+    <style name="concert_one_48">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">48sp</item>
+    </style>
+    <style name="concert_one_49">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">49sp</item>
+    </style>
+    <style name="concert_one_50">
+        <item name="android:fontFamily">@font/concert_one</item>
+        <item name="android:textSize">50sp</item>
+    </style>
+
+    <!-- dms_bold -->
+    <style name="dms_bold_1">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">1sp</item>
+    </style>
+    <style name="dms_bold_2">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">2sp</item>
+    </style>
+    <style name="dms_bold_3">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">3sp</item>
+    </style>
+    <style name="dms_bold_4">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">4sp</item>
+    </style>
+    <style name="dms_bold_5">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">5sp</item>
+    </style>
+    <style name="dms_bold_6">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">6sp</item>
+    </style>
+    <style name="dms_bold_7">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">7sp</item>
+    </style>
+    <style name="dms_bold_8">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">8sp</item>
+    </style>
+    <style name="dms_bold_9">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">9sp</item>
+    </style>
+    <style name="dms_bold_10">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+    <style name="dms_bold_11">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="dms_bold_12">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="dms_bold_13">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="dms_bold_14">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="dms_bold_15">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="dms_bold_16">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="dms_bold_17">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="dms_bold_18">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="dms_bold_19">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">19sp</item>
+    </style>
+    <style name="dms_bold_20">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="dms_bold_21">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">21sp</item>
+    </style>
+    <style name="dms_bold_22">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="dms_bold_23">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">23sp</item>
+    </style>
+    <style name="dms_bold_24">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="dms_bold_25">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">25sp</item>
+    </style>
+    <style name="dms_bold_26">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+    <style name="dms_bold_27">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">27sp</item>
+    </style>
+    <style name="dms_bold_28">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="dms_bold_29">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">29sp</item>
+    </style>
+    <style name="dms_bold_30">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">30sp</item>
+    </style>
+    <style name="dms_bold_31">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">31sp</item>
+    </style>
+    <style name="dms_bold_32">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+    <style name="dms_bold_33">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">33sp</item>
+    </style>
+    <style name="dms_bold_34">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">34sp</item>
+    </style>
+    <style name="dms_bold_35">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">35sp</item>
+    </style>
+    <style name="dms_bold_36">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">36sp</item>
+    </style>
+    <style name="dms_bold_37">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">37sp</item>
+    </style>
+    <style name="dms_bold_38">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">38sp</item>
+    </style>
+    <style name="dms_bold_39">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">39sp</item>
+    </style>
+    <style name="dms_bold_40">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">40sp</item>
+    </style>
+    <style name="dms_bold_41">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">41sp</item>
+    </style>
+    <style name="dms_bold_42">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">42sp</item>
+    </style>
+    <style name="dms_bold_43">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">43sp</item>
+    </style>
+    <style name="dms_bold_44">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">44sp</item>
+    </style>
+    <style name="dms_bold_45">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">45sp</item>
+    </style>
+    <style name="dms_bold_46">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">46sp</item>
+    </style>
+    <style name="dms_bold_47">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">47sp</item>
+    </style>
+    <style name="dms_bold_48">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">48sp</item>
+    </style>
+    <style name="dms_bold_49">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">49sp</item>
+    </style>
+    <style name="dms_bold_50">
+        <item name="android:fontFamily">@font/dms_bold</item>
+        <item name="android:textSize">50sp</item>
+    </style>
+
+    <!-- dms_mediudm -->
+    <style name="dms_mediudm_1">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">1sp</item>
+    </style>
+    <style name="dms_mediudm_2">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">2sp</item>
+    </style>
+    <style name="dms_mediudm_3">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">3sp</item>
+    </style>
+    <style name="dms_mediudm_4">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">4sp</item>
+    </style>
+    <style name="dms_mediudm_5">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">5sp</item>
+    </style>
+    <style name="dms_mediudm_6">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">6sp</item>
+    </style>
+    <style name="dms_mediudm_7">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">7sp</item>
+    </style>
+    <style name="dms_mediudm_8">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">8sp</item>
+    </style>
+    <style name="dms_mediudm_9">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">9sp</item>
+    </style>
+    <style name="dms_mediudm_10">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+    <style name="dms_mediudm_11">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="dms_mediudm_12">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="dms_mediudm_13">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="dms_mediudm_14">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="dms_mediudm_15">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="dms_mediudm_16">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="dms_mediudm_17">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="dms_mediudm_18">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="dms_mediudm_19">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">19sp</item>
+    </style>
+    <style name="dms_mediudm_20">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="dms_mediudm_21">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">21sp</item>
+    </style>
+    <style name="dms_mediudm_22">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="dms_mediudm_23">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">23sp</item>
+    </style>
+    <style name="dms_mediudm_24">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="dms_mediudm_25">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">25sp</item>
+    </style>
+    <style name="dms_mediudm_26">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+    <style name="dms_mediudm_27">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">27sp</item>
+    </style>
+    <style name="dms_mediudm_28">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="dms_mediudm_29">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">29sp</item>
+    </style>
+    <style name="dms_mediudm_30">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">30sp</item>
+    </style>
+    <style name="dms_mediudm_31">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">31sp</item>
+    </style>
+    <style name="dms_mediudm_32">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+    <style name="dms_mediudm_33">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">33sp</item>
+    </style>
+    <style name="dms_mediudm_34">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">34sp</item>
+    </style>
+    <style name="dms_mediudm_35">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">35sp</item>
+    </style>
+    <style name="dms_mediudm_36">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">36sp</item>
+    </style>
+    <style name="dms_mediudm_37">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">37sp</item>
+    </style>
+    <style name="dms_mediudm_38">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">38sp</item>
+    </style>
+    <style name="dms_mediudm_39">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">39sp</item>
+    </style>
+    <style name="dms_mediudm_40">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">40sp</item>
+    </style>
+    <style name="dms_mediudm_41">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">41sp</item>
+    </style>
+    <style name="dms_mediudm_42">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">42sp</item>
+    </style>
+    <style name="dms_mediudm_43">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">43sp</item>
+    </style>
+    <style name="dms_mediudm_44">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">44sp</item>
+    </style>
+    <style name="dms_mediudm_45">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">45sp</item>
+    </style>
+    <style name="dms_mediudm_46">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">46sp</item>
+    </style>
+    <style name="dms_mediudm_47">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">47sp</item>
+    </style>
+    <style name="dms_mediudm_48">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">48sp</item>
+    </style>
+    <style name="dms_mediudm_49">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">49sp</item>
+    </style>
+    <style name="dms_mediudm_50">
+        <item name="android:fontFamily">@font/dms_mediudm</item>
+        <item name="android:textSize">50sp</item>
+    </style>
+
+    <!-- dms_regular -->
+    <style name="dms_regular_1">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">1sp</item>
+    </style>
+    <style name="dms_regular_2">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">2sp</item>
+    </style>
+    <style name="dms_regular_3">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">3sp</item>
+    </style>
+    <style name="dms_regular_4">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">4sp</item>
+    </style>
+    <style name="dms_regular_5">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">5sp</item>
+    </style>
+    <style name="dms_regular_6">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">6sp</item>
+    </style>
+    <style name="dms_regular_7">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">7sp</item>
+    </style>
+    <style name="dms_regular_8">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">8sp</item>
+    </style>
+    <style name="dms_regular_9">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">9sp</item>
+    </style>
+    <style name="dms_regular_10">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+    <style name="dms_regular_11">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="dms_regular_12">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="dms_regular_13">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="dms_regular_14">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="dms_regular_15">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="dms_regular_16">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="dms_regular_17">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="dms_regular_18">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="dms_regular_19">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">19sp</item>
+    </style>
+    <style name="dms_regular_20">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="dms_regular_21">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">21sp</item>
+    </style>
+    <style name="dms_regular_22">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="dms_regular_23">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">23sp</item>
+    </style>
+    <style name="dms_regular_24">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="dms_regular_25">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">25sp</item>
+    </style>
+    <style name="dms_regular_26">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+    <style name="dms_regular_27">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">27sp</item>
+    </style>
+    <style name="dms_regular_28">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="dms_regular_29">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">29sp</item>
+    </style>
+    <style name="dms_regular_30">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">30sp</item>
+    </style>
+    <style name="dms_regular_31">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">31sp</item>
+    </style>
+    <style name="dms_regular_32">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+    <style name="dms_regular_33">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">33sp</item>
+    </style>
+    <style name="dms_regular_34">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">34sp</item>
+    </style>
+    <style name="dms_regular_35">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">35sp</item>
+    </style>
+    <style name="dms_regular_36">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">36sp</item>
+    </style>
+    <style name="dms_regular_37">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">37sp</item>
+    </style>
+    <style name="dms_regular_38">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">38sp</item>
+    </style>
+    <style name="dms_regular_39">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">39sp</item>
+    </style>
+    <style name="dms_regular_40">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">40sp</item>
+    </style>
+    <style name="dms_regular_41">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">41sp</item>
+    </style>
+    <style name="dms_regular_42">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">42sp</item>
+    </style>
+    <style name="dms_regular_43">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">43sp</item>
+    </style>
+    <style name="dms_regular_44">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">44sp</item>
+    </style>
+    <style name="dms_regular_45">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">45sp</item>
+    </style>
+    <style name="dms_regular_46">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">46sp</item>
+    </style>
+    <style name="dms_regular_47">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">47sp</item>
+    </style>
+    <style name="dms_regular_48">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">48sp</item>
+    </style>
+    <style name="dms_regular_49">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">49sp</item>
+    </style>
+    <style name="dms_regular_50">
+        <item name="android:fontFamily">@font/dms_regular</item>
+        <item name="android:textSize">50sp</item>
+    </style>
+
+    <!-- dms_semibold -->
+    <style name="dms_semibold_1">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">1sp</item>
+    </style>
+    <style name="dms_semibold_2">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">2sp</item>
+    </style>
+    <style name="dms_semibold_3">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">3sp</item>
+    </style>
+    <style name="dms_semibold_4">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">4sp</item>
+    </style>
+    <style name="dms_semibold_5">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">5sp</item>
+    </style>
+    <style name="dms_semibold_6">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">6sp</item>
+    </style>
+    <style name="dms_semibold_7">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">7sp</item>
+    </style>
+    <style name="dms_semibold_8">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">8sp</item>
+    </style>
+    <style name="dms_semibold_9">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">9sp</item>
+    </style>
+    <style name="dms_semibold_10">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">10sp</item>
+    </style>
+    <style name="dms_semibold_11">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+    <style name="dms_semibold_12">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+    <style name="dms_semibold_13">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+    <style name="dms_semibold_14">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="dms_semibold_15">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+    <style name="dms_semibold_16">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="dms_semibold_17">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">17sp</item>
+    </style>
+    <style name="dms_semibold_18">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="dms_semibold_19">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">19sp</item>
+    </style>
+    <style name="dms_semibold_20">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+    <style name="dms_semibold_21">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">21sp</item>
+    </style>
+    <style name="dms_semibold_22">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+    <style name="dms_semibold_23">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">23sp</item>
+    </style>
+    <style name="dms_semibold_24">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+    <style name="dms_semibold_25">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">25sp</item>
+    </style>
+    <style name="dms_semibold_26">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+    <style name="dms_semibold_27">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">27sp</item>
+    </style>
+    <style name="dms_semibold_28">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+    <style name="dms_semibold_29">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">29sp</item>
+    </style>
+    <style name="dms_semibold_30">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">30sp</item>
+    </style>
+    <style name="dms_semibold_31">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">31sp</item>
+    </style>
+    <style name="dms_semibold_32">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">32sp</item>
+    </style>
+    <style name="dms_semibold_33">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">33sp</item>
+    </style>
+    <style name="dms_semibold_34">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">34sp</item>
+    </style>
+    <style name="dms_semibold_35">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">35sp</item>
+    </style>
+    <style name="dms_semibold_36">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">36sp</item>
+    </style>
+    <style name="dms_semibold_37">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">37sp</item>
+    </style>
+    <style name="dms_semibold_38">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">38sp</item>
+    </style>
+    <style name="dms_semibold_39">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">39sp</item>
+    </style>
+    <style name="dms_semibold_40">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">40sp</item>
+    </style>
+    <style name="dms_semibold_41">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">41sp</item>
+    </style>
+    <style name="dms_semibold_42">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">42sp</item>
+    </style>
+    <style name="dms_semibold_43">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">43sp</item>
+    </style>
+    <style name="dms_semibold_44">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">44sp</item>
+    </style>
+    <style name="dms_semibold_45">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">45sp</item>
+    </style>
+    <style name="dms_semibold_46">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">46sp</item>
+    </style>
+    <style name="dms_semibold_47">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">47sp</item>
+    </style>
+    <style name="dms_semibold_48">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">48sp</item>
+    </style>
+    <style name="dms_semibold_49">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">49sp</item>
+    </style>
+    <style name="dms_semibold_50">
+        <item name="android:fontFamily">@font/dms_semibold</item>
+        <item name="android:textSize">50sp</item>
+    </style>
+
+</resources>

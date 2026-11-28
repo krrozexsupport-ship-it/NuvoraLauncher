@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    tools:context=".Fragment.SoundFragment">
+
+    <FrameLayout
+        android:id="@+id/turntable_container"
+        android:layout_width="140dp"
+        android:layout_height="136dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="36dp"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/iv_disk"
+            android:layout_width="125dp"
+            android:layout_height="125dp"
+            android:layout_gravity="start|center_vertical"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_disk" />
+
+        <ImageView
+            android:id="@+id/iv_stick"
+            android:layout_width="31dp"
+            android:layout_height="86dp"
+            android:layout_gravity="end|top"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="2dp"
+            android:contentDescription="Tonearm"
+            android:src="@drawable/ic_stik" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/track_info_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="20dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="@id/turntable_container"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/turntable_container"
+        app:layout_constraintTop_toTopOf="@id/turntable_container">
+
+        <TextView
+            android:id="@+id/tv_player_name"
+            style="@style/dms_bold_10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:alpha="0.75"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textColor="#1E1A16"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_track_title"
+            style="@style/concert_one_20"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="2"
+            android:text="No music playing"
+            android:textColor="#1E1A16" />
+
+        <TextView
+            android:id="@+id/tv_track_artist"
+            style="@style/dms_bold_11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:ellipsize="end"
+            android:includeFontPadding="false"
+            android:maxLines="1"
+            android:textColor="#1E1A16"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/tv_playback_state"
+            style="@style/dms_bold_10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:alpha="0.7"
+            android:includeFontPadding="false"
+            android:textColor="#1E1A16"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/btn_enable_media_access"
+        style="@style/dms_bold_12"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_search_apps"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="10dp"
+        android:text="Enable Media Access"
+        android:textColor="#FFFFFF"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/turntable_container" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
